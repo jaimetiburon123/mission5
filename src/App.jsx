@@ -1,5 +1,7 @@
 import Navbar from "./components/Navbar";
 import Hero from "./components/Hero";
+import Features from "./components/Features";
+import HowItWorks from "./components/HowItWorks";
 
 export default function App() {
   return (
@@ -7,8 +9,10 @@ export default function App() {
       <Navbar />
       <main>
         <Hero />
+        <Features />
+        <HowItWorks />
 
-        {/* Temporary: the next sections arrive in steps 2–5 */}
+        {/* Temporary: the next sections arrive in steps 3–5 */}
         <section className="mx-auto max-w-6xl px-gutter py-16 text-center">
           <p className="font-display text-2xl font-semibold text-pitch-700 uppercase">
             More sections coming soon…
