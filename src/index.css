@@ -1,0 +1,47 @@
+@import "tailwindcss";
+
+/* ------------------------------------------------------------
+   Design system: our own tokens (CSS-first, no tailwind.config.js)
+   Each token creates utilities (bg-pitch-700, font-display…)
+   AND a native CSS variable (var(--color-pitch-700)).
+   ------------------------------------------------------------ */
+@theme {
+  /* Pitch greens: the main brand colour (same as the 5 a-side app) */
+  --color-pitch-50: #effaf1;
+  --color-pitch-100: #d8f3dd;
+  --color-pitch-300: #86d499;
+  --color-pitch-500: #2f9a4f;
+  --color-pitch-600: #1d7a3b;
+  --color-pitch-700: #14632f;
+  --color-pitch-800: #0f4d25;
+  --color-pitch-900: #0b3d1e;
+  --color-pitch-950: #06230f;
+
+  /* Accent: the lime of the "5" in the logo */
+  --color-lime: #c6f135;
+  --color-lime-dark: #a3cc1c;
+
+  /* Chalk: the white of the pitch lines */
+  --color-chalk: #f5f7f2;
+
+  /* Typography: a condensed, sporty font for headings */
+  --font-display: "Barlow Condensed", system-ui, sans-serif;
+  --font-sans: "Inter", system-ui, sans-serif;
+
+  /* Named spacing token for the page side margins */
+  --spacing-gutter: 1.25rem;
+
+  /* Radius for cards */
+  --radius-card: 1.25rem;
+}
+
+/* Our own utility: the striped "football pitch" background.
+   @utility makes it behave like a native class (it accepts md:, dark:…) */
+@utility bg-pitch-stripes {
+  background-color: var(--color-pitch-700);
+  background-image: repeating-linear-gradient(
+    90deg,
+    var(--color-pitch-700) 0 4rem,
+    var(--color-pitch-600) 4rem 8rem
+  );
+}
