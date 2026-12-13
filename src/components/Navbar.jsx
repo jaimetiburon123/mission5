@@ -1,4 +1,5 @@
 import Logo from "./Logo";
+import ThemeToggle from "./ThemeToggle";
 
 const LINKS = [
   { href: "#how-it-works", label: "How it works" },
@@ -9,7 +10,7 @@ const LINKS = [
 export default function Navbar() {
   return (
     // sticky top-0: the bar stays at the top while scrolling
-    <header className="sticky top-0 z-10 bg-pitch-900/95 text-chalk backdrop-blur">
+    <header className="sticky top-0 z-10 bg-pitch-900/95 text-chalk backdrop-blur dark:border-b-2 dark:border-pitch-800 dark:bg-pitch-950/95">
       {/* Flexbox: ONE row, logo on the left and links on the right */}
       <nav
         aria-label="Main"
@@ -36,12 +37,18 @@ export default function Navbar() {
           ))}
         </ul>
 
-        <a
-          href="#formats"
-          className="rounded-full bg-lime px-4 py-2 text-sm font-bold text-pitch-950 transition hover:bg-lime-dark focus-visible:outline-hidden focus-visible:ring-2 focus-visible:ring-chalk md:px-5 md:text-base"
-        >
-          Join the league
-        </a>
+        {/* Theme button + main button, side by side (Flexbox) */}
+        <div className="flex items-center gap-2 md:gap-3">
+          <ThemeToggle />
+          <a
+            href="#formats"
+            className="rounded-full bg-lime px-4 py-2 text-sm font-bold whitespace-nowrap text-pitch-950 transition hover:bg-lime-dark focus-visible:outline-hidden focus-visible:ring-2 focus-visible:ring-chalk md:px-5 md:text-base"
+          >
+            {/* Short text on small phones, full text from sm: (640px) */}
+            <span className="sm:hidden">Join</span>
+            <span className="hidden sm:inline">Join the league</span>
+          </a>
+        </div>
       </nav>
     </header>
   );

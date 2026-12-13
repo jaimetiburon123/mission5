@@ -1,5 +1,8 @@
 @import "tailwindcss";
 
+/* Dark mode controlled by a class: dark: applies when <html> has class="dark" */
+@custom-variant dark (&:where(.dark, .dark *));
+
 /* ------------------------------------------------------------
    Design system: our own tokens (CSS-first, no tailwind.config.js)
    Each token creates utilities (bg-pitch-700, font-display…)
@@ -43,5 +46,15 @@
     90deg,
     var(--color-pitch-700) 0 4rem,
     var(--color-pitch-600) 4rem 8rem
+  );
+}
+
+/* Night version of the pitch: darker stripes for dark mode */
+@utility bg-pitch-stripes-night {
+  background-color: var(--color-pitch-900);
+  background-image: repeating-linear-gradient(
+    90deg,
+    var(--color-pitch-900) 0 4rem,
+    var(--color-pitch-800) 4rem 8rem
   );
 }

@@ -3,7 +3,7 @@ export default function Hero() {
     <section
       id="top"
       aria-labelledby="hero-title"
-      className="bg-pitch-stripes border-b-8 border-chalk text-chalk"
+      className="bg-pitch-stripes border-b-8 border-chalk text-chalk dark:bg-pitch-stripes-night dark:border-pitch-800"
     >
       {/* Flexbox in a column: everything centred, one item under another */}
       <div className="mx-auto flex max-w-4xl flex-col items-center px-gutter py-20 text-center md:py-28 lg:py-36">

@@ -7,7 +7,7 @@ export default function Logo({ size = "md" }) {
   const s = sizes[size];
 
   return (
-    <span className={`inline-flex items-center font-display font-extrabold italic tracking-wide ${s.wrap}`}>
+    <span className={`inline-flex items-center whitespace-nowrap font-display font-extrabold italic tracking-wide ${s.wrap}`}>
       <span
         className={`grid place-items-center rounded-full bg-chalk not-italic text-pitch-900 ${s.circle}`}
         aria-hidden="true"

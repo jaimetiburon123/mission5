@@ -11,6 +11,15 @@
       rel="stylesheet"
     />
     <meta name="description" content="5 a-side: the weekend five-a-side football league. Register your team." />
+    <script>
+      // Apply the saved theme BEFORE React draws the page (avoids a white flash).
+      // First visit: follow the computer's setting.
+      const saved = localStorage.getItem("theme");
+      const prefersDark = window.matchMedia("(prefers-color-scheme: dark)").matches;
+      if (saved === "dark" || (saved === null && prefersDark)) {
+        document.documentElement.classList.add("dark");
+      }
+    </script>
     <title>5 a-side · The weekend five-a-side league</title>
   </head>
   <body>

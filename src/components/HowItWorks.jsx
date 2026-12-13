@@ -5,7 +5,7 @@ export default function HowItWorks() {
     <section
       id="how-it-works"
       aria-labelledby="how-title"
-      className="scroll-mt-16 bg-pitch-900 px-gutter py-20 text-chalk md:py-28"
+      className="scroll-mt-16 bg-pitch-900 px-gutter py-20 text-chalk md:py-28 dark:border-y-2 dark:border-pitch-800 dark:bg-pitch-950"
     >
       <div className="mx-auto max-w-6xl">
         <div className="mx-auto max-w-2xl text-center">
@@ -24,7 +24,7 @@ export default function HowItWorks() {
           {STEPS.map((step) => (
             <li
               key={step.number}
-              className="flex flex-1 gap-5 rounded-card border-2 border-pitch-700 bg-pitch-800 p-6 md:flex-col"
+              className="flex flex-1 gap-5 rounded-card border-2 border-pitch-700 bg-pitch-800 p-6 md:flex-col dark:border-pitch-800 dark:bg-pitch-900"
             >
               <span
                 className="w-12 shrink-0 font-display text-7xl leading-none font-extrabold text-lime italic"
