@@ -89,3 +89,31 @@ export const FORMATS = [
     featured: true,
   },
 ];
+
+export const FAQS = [
+  {
+    question: "How do I register my team?",
+    answer:
+      "The captain fills in the registration form: team name, email, squad size, shirt colour, match days and level. If something is missing, the form tells you exactly what to fix. Once it's sent, your team appears in the league list.",
+  },
+  {
+    question: "Can I change my match days later?",
+    answer:
+      "Yes. Before the season starts, the captain can ask the league to change the match days. Once the calendar is made, changes depend on the other teams.",
+  },
+  {
+    question: "What if my team is short of players?",
+    answer:
+      "That's why squads can have up to 10 players: keep some subs. If you still can't make it, tell the league in advance and the match can be moved.",
+  },
+  {
+    question: "Why do competitive teams need a phone number?",
+    answer:
+      "Competitive matches have referees and fixed times, so the league needs to reach the captain quickly if something changes. Casual teams only need an email.",
+  },
+  {
+    question: "What happens when the league is full?",
+    answer:
+      "The league has 8 teams. When the last spot is taken, registrations close. If a team leaves, the spot opens again for whoever registers first.",
+  },
+];

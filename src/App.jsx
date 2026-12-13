@@ -1,9 +1,12 @@
 import Navbar from "./components/Navbar";
 import Hero from "./components/Hero";
+import Stats from "./components/Stats";
 import Features from "./components/Features";
 import HowItWorks from "./components/HowItWorks";
-import Stats from "./components/Stats";
 import Formats from "./components/Formats";
+import Faq from "./components/Faq";
+import FinalCta from "./components/FinalCta";
+import Footer from "./components/Footer";
 
 export default function App() {
   return (
@@ -15,14 +18,10 @@ export default function App() {
         <Features />
         <HowItWorks />
         <Formats />
-
-        {/* Temporary: the next sections arrive in step 5 */}
-        <section className="mx-auto max-w-6xl px-gutter py-16 text-center">
-          <p className="font-display text-2xl font-semibold text-pitch-700 uppercase dark:text-pitch-300">
-            More sections coming soon…
-          </p>
-        </section>
+        <Faq />
+        <FinalCta />
       </main>
+      <Footer />
     </div>
   );
 }
