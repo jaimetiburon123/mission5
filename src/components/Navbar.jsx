@@ -1,5 +1,6 @@
 import Logo from "./Logo";
 import ThemeToggle from "./ThemeToggle";
+import Button from "./ui/Button";
 
 const LINKS = [
   { href: "#how-it-works", label: "How it works" },
@@ -40,14 +41,11 @@ export default function Navbar() {
         {/* Theme button + main button, side by side (Flexbox) */}
         <div className="flex items-center gap-2 md:gap-3">
           <ThemeToggle />
-          <a
-            href="#formats"
-            className="rounded-full bg-lime px-4 py-2 text-sm font-bold whitespace-nowrap text-pitch-950 transition hover:bg-lime-dark focus-visible:outline-hidden focus-visible:ring-2 focus-visible:ring-chalk md:px-5 md:text-base"
-          >
+          <Button href="#formats" size="sm" className="md:px-5 md:text-base">
             {/* Short text on small phones, full text from sm: (640px) */}
             <span className="sm:hidden">Join</span>
             <span className="hidden sm:inline">Join the league</span>
-          </a>
+          </Button>
         </div>
       </nav>
     </header>

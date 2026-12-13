@@ -50,3 +50,42 @@ export const STEPS = [
     text: "Show up on your match days, play and enjoy the best part of the week.",
   },
 ];
+
+export const STATS = [
+  { value: "8", label: "teams per season" },
+  { value: "3", label: "match days a week" },
+  { value: "5–10", label: "players per squad" },
+  { value: "1", label: "trophy to win" },
+];
+
+export const FORMATS = [
+  {
+    id: "casual",
+    icon: "🙂",
+    name: "Casual",
+    price: "€60",
+    tagline: "For friends who just want to play.",
+    features: [
+      "A match every weekend",
+      "Pick your match days",
+      "Squads of 5 to 10 players",
+      "Choose your shirt colour",
+    ],
+    featured: false,
+  },
+  {
+    id: "competitive",
+    icon: "🏆",
+    name: "Competitive",
+    price: "€90",
+    tagline: "For teams who play to win.",
+    features: [
+      "Everything in Casual",
+      "A referee in every match",
+      "League table and top scorers",
+      "The trophy for the champions",
+      "Captain's phone required",
+    ],
+    featured: true,
+  },
+];

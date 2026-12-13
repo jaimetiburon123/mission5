@@ -1,3 +1,6 @@
+import Badge from "./ui/Badge";
+import Button from "./ui/Button";
+
 export default function Hero() {
   return (
     <section
@@ -7,9 +10,7 @@ export default function Hero() {
     >
       {/* Flexbox in a column: everything centred, one item under another */}
       <div className="mx-auto flex max-w-4xl flex-col items-center px-gutter py-20 text-center md:py-28 lg:py-36">
-        <p className="rounded-full border-2 border-lime/60 bg-pitch-900/60 px-4 py-1 text-sm font-semibold tracking-wide text-lime uppercase">
-          Season 2027 · Registrations open
-        </p>
+        <Badge variant="outline">Season 2027 · Registrations open</Badge>
 
         {/* Mobile-first: text-5xl on phones, bigger from md: and lg: */}
         <h1
@@ -26,18 +27,12 @@ export default function Hero() {
 
         {/* Buttons: stacked on mobile, side by side from sm: (640px) up */}
         <div className="mt-10 flex w-full flex-col gap-3 sm:w-auto sm:flex-row sm:gap-4">
-          <a
-            href="#formats"
-            className="rounded-full bg-lime px-8 py-4 text-lg font-bold text-pitch-950 shadow-lg transition hover:-translate-y-0.5 hover:bg-lime-dark focus-visible:outline-hidden focus-visible:ring-4 focus-visible:ring-chalk"
-          >
+          <Button href="#formats" size="lg">
             Register your team ⚽
-          </a>
-          <a
-            href="#how-it-works"
-            className="rounded-full border-2 border-chalk px-8 py-4 text-lg font-bold text-chalk transition hover:bg-chalk hover:text-pitch-900 focus-visible:outline-hidden focus-visible:ring-4 focus-visible:ring-lime"
-          >
+          </Button>
+          <Button href="#how-it-works" variant="outline" size="lg">
             How it works
-          </a>
+          </Button>
         </div>
       </div>
     </section>
